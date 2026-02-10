@@ -21,7 +21,7 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
-      title: "Message Sent!",
+      title: "Message Sent",
       description: "We'll get back to you within 24 hours.",
     });
     setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
