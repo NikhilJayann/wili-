@@ -24,7 +24,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="font-serif text-2xl font-semibold tracking-wide hover:text-primary transition-colors">
-            VogueCraft
+            VAXTRA
           </Link>
 
           {/* Desktop Navigation */}

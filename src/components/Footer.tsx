@@ -10,9 +10,9 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div>
-            <h3 className="font-serif text-2xl font-semibold mb-4">VogueCraft</h3>
+            <h3 className="font-serif text-2xl font-semibold mb-4">VAXTRA</h3>
             <p className="text-muted-foreground text-sm mb-4">
-              Premium custom-designed dresses for men and women. Crafting elegance since 2024.
+              Premium custom-designed dresses for men and women. Crafting elegance since 2025.
             </p>
             <div className="flex space-x-3">
               <Button variant="ghost" size="icon" className="rounded-full hover:bg-primary/10">
@@ -68,7 +68,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center space-x-2">
                 <Mail className="h-4 w-4 flex-shrink-0" />
-                <span>hello@voguecraft.com</span>
+                <span>hello@vaxtra.com</span>
               </li>
             </ul>
           </div>
@@ -93,7 +93,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-8 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} VogueCraft Studio. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} VAXTRA Studio. All rights reserved.</p>
         </div>
       </div>
     </footer>

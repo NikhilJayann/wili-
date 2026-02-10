@@ -56,9 +56,9 @@ const Home = () => {
         <div className="container relative z-10 mx-auto px-4">
           <div className="max-w-2xl animate-fade-in">
             <h1 className="font-serif text-5xl md:text-7xl font-bold mb-6 leading-tight">
-              Crafting Elegance,
+              Wili ,
               <br />
-              <span className="text-primary">Defining Style</span>
+              <span className="text-primary">Wear It Love It</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
               Premium custom-designed dresses for those who appreciate timeless elegance and impeccable craftsmanship.

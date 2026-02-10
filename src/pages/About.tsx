@@ -1,5 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Award, Heart, Sparkles, Users } from "lucide-react";
+import nikhilImage from "@/assets/WhatsApp Image 2025-11-01 at 21.02.15.jpeg"; 
 
 const About = () => {
   const values = [
@@ -40,7 +41,7 @@ const About = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
           <div className="animate-slide-up">
             <img
-              src="https://images.unsplash.com/photo-1558769132-cb1aea3f5f4f?w=800&q=80"
+              src={nikhilImage}
               alt="Fashion Design Studio"
               className="w-full rounded-lg shadow-xl aspect-[4/3] object-cover"
             />
@@ -109,9 +110,10 @@ const About = () => {
                 image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
               },
               {
-                name: "Marcus Williams",
+                name: "Adhithyan",
                 role: "Master Tailor",
-                image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+                image: nikhilImage,
+
               },
               {
                 name: "Priya Sharma",
